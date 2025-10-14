@@ -1,0 +1,130 @@
+tbody tr.titre2 th, tbody tr.titre2 td,
+tbody tr.titre1 th, tbody tr.titre1 td {
+  background: #f7d0e0;
+}
+
+thead tr {
+  background: #f5e6c5;
+}
+.Diva > img {
+  margin-bottom: 32px;
+  border-radius: 20px;
+}
+table img {
+  width: 150px;
+  height: 200px;
+  object-fit: cover;
+  /* style initial, pas d'effet particulier */
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+table img:hover {
+  transform: scale(1.2) translateX(20px);
+  border-radius: 20px;
+  z-index: 10;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+}
+
+body {
+  background: #111;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+h1 {
+color: rgb(83, 1, 1);
+font-size: 80px;
+}
+
+.Diva {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0;
+  width: 100%;
+  min-height: 500px;
+  border-radius: 0;
+  box-shadow: none;
+  position: relative;
+}
+
+table {
+  border-collapse: collapse;
+  border: 2px solid #4b4343;
+  font-family: sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  /* style initial, pas d'arrondi */
+}
+
+table th, table td {
+  border: 1.5px solid #582424;
+}
+
+caption {
+  caption-side: bottom;
+  padding: 10px;
+  font-weight: bold;
+}
+
+.titre1, 
+.titre2 {
+  color: rgb(255, 255, 255);
+}
+
+td:last-of-type {
+  text-align: center;
+}
+
+tbody > tr:nth-of-type(even) {
+  background-color: rgb(99, 110, 156);
+}
+
+tfoot th {
+  text-align: right;
+}
+
+tfoot td {
+  font-weight: bold;
+}
+
+body {
+  margin: 0;
+}
+
+nav { /* bandeau pour circuler entre les différentes pages */
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	height: var(--nav-height);
+	background: #000;
+	border: none;
+	box-shadow: none;
+	z-index: 9999; /* au-dessus du contenu pour rester cliquable */
+	padding: 10px 20px;
+	display: flex;
+	gap: 20px;
+	align-items: center;
+	box-sizing: border-box;
+}
+
+
+nav a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  font-size: 16px;
+  padding: 6px 12px;
+  border-radius: 4px;
+  transition: 0.2s;
+  transition: 0.2s, transform 0.2s;
+}
+
+nav a:hover {
+  background: #333;
+  transform: scale(1.2);
+}
+

@@ -1,0 +1,70 @@
+img[src*="MUSIC2-Red-Leather-A-Ciesko--scaled.jpg"] {
+	border-radius: 20px;
+}
+h1 {
+color: rgb(83, 1, 1);
+font-size: 80px;
+}
+
+:root { --nav-height: 60px; }
+
+body {
+ 	background: #111;
+ 	margin: 0;
+ 	min-height: 100vh;
+ 	display: flex;
+ 	flex-direction: column;
+ 	align-items: center;
+ 	justify-content: center;
+ 	padding-top: var(--nav-height); /* empêche le contenu d'être caché sous la nav */
+}
+
+nav {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	height: var(--nav-height);
+	background: #000;
+	border: none;
+	box-shadow: none;
+	z-index: 9999; /* au-dessus du contenu pour rester cliquable */
+	padding: 10px 20px;
+	display: flex;
+	gap: 20px;
+	align-items: center;
+	box-sizing: border-box;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 6px 12px;
+  border-radius: 4px;
+  transition: 0.2s, transform 0.2s;
+}
+
+nav a:hover {
+  background: #333;
+  transform: scale(1.2);
+}
+
+.content-block {
+	background: #333;
+	color: #fff;
+	padding: 32px 24px;
+	border-radius: 16px;
+	box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+	max-width: 600px;
+	text-align: center;
+	}
+
+	.content-block img {
+		border-radius: 20px;
+}
+
+p {
+	color: #fff;
+	font-size: 18px;
+}

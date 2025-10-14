@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="Contact.css"/>
+</head>
+<body>
+
+<!-- Barre noire en haut -->
+<nav>
+  <a href="index.html">Accueil</a>
+  <a href="Musiques.html">Musique</a>
+  <a href="Contact.html">Contact</a>
+</nav>
+<div class = "fenetre">
+    <label for="nom">Nom :</label>
+    <input type="text" id="nom" name="nom" required><br><br>
+    
+    <label for="prenom">Prénom :</label>
+    <input type="text" id="prenom" name="prenom" required><br><br>
+
+    <label for="telephone">Numéro de téléphone :</label>
+    <input type="tel" id="telephone" name="telephone" pattern="[0-9]{10}" placeholder="0612345678" required><br><br>
+
+    <label for="email">Email :</label>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="commentaire">Commentaire :</label>
+    <textarea id="commentaire" name="commentaire" rows="6" placeholder="Écrivez votre message ici..." required style="max-width: 499px; min-width: 499px;"></textarea><br><br>
+</div>
+</body>
+</html>
